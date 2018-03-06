@@ -56,6 +56,10 @@ And this is what you will see (I just made it simple)
 
 ![Web example](https://github.com/dleonn/Salesforce-Customer-Survey/blob/master/img/CSS_Example_Web.png)
 
+Once you have everything working, you can make something like this to make even more visual the rating on your CustomerService object : 
+
+https://success.salesforce.com/answers?id=90630000000gzeVAAQ (Lead Quality or Lead Score)
+
 Hope this help you to make an even better and complex page of customer survey !
 
 😎 
